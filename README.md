@@ -1,10 +1,10 @@
-# 🥟 OJT Attendance System
+# OJT Attendance System
 
 A high-performance modular **OJT Attendance Monitoring System** built in Java (Swing) utilizing a layered architecture. It supports connection pooling (via HikariCP), asynchronous background sync polling, local memory caching, and dual-profile database portability (supporting remote MySQL/Aiven MySQL over SSL and local SQLite fallback).
 
 ---
 
-## ✨ Key Features
+## Key Features
 1. **Interactive Launcher**: A splash landing screen to run either the **Employee Kiosk** or **Admin Control Portal**.
 2. **Employee Kiosk Mode**: 
    - **Interactive Selector**: Real-time fuzzy filtering dropdown (JComboBox) matching employees by name or code as they type.
@@ -23,7 +23,7 @@ A high-performance modular **OJT Attendance Monitoring System** built in Java (S
 
 ---
 
-## 🛠️ Database Setup Guide
+## Database Setup Guide
 
 > [!IMPORTANT]
 > **Default Administrative Credentials:**
@@ -106,7 +106,7 @@ To set up a remote cloud database with SSL enabled:
 
 ---
 
-## 🐣 Newbie Onboarding Guide (Step-by-Step)
+## Newbie Onboarding Guide (Step-by-Step)
 
 If you are new to Git, Java development, or terminal commands, follow these exact steps to get the project running on your machine:
 
@@ -133,7 +133,7 @@ cd "OJT-Attendance-System"
 
 ---
 
-## 🚀 Build & Run Instructions
+## Build & Run Instructions
 
 ### Prerequisites
 - **JDK 21** or higher.
@@ -176,7 +176,7 @@ java -jar target/siomai-1.0-SNAPSHOT.jar
 
 ---
 
-## 📂 Class-by-Class Documentation
+## Class-by-Class Documentation
 
 ### 1. Database & Infrastructure Layer
 - **[DatabaseConnector.java](./src/main/java/org/groupfive/siomai/database/DatabaseConnector.java)**: Manages SQL connection pools using HikariCP for MySQL, or sets up a local SQLite connection fallback. Runs schema initializations exactly once per application boot (safeguarded via synchronization and boolean flag).
@@ -207,7 +207,7 @@ java -jar target/siomai-1.0-SNAPSHOT.jar
 
 ---
 
-## 🗃️ Database Schema & Query Reference
+## Database Schema & Query Reference
 
 ### 1. Database Schema
 The database uses a relational schema. Below is a layout of each table, matching both SQLite and MySQL definitions:
